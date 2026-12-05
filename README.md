@@ -1,6 +1,6 @@
-# CSC4702 Assignment 1 - Forward and Inverse Kinematics (2-D SCARA)
+# Forward and Inverse Kinematics Algorithm V1.0
 
-Java 17 + JavaFX 21, built with Maven. **Due: Friday 1/1/2027** (submit via PutraBlast: source code, report and demo video).
+Java 17 + JavaFX 21, built with Maven.
 
 ## Project layout
 
