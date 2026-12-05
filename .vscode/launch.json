@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Part A - Forward Kinematics (JavaFX)",
+            "request": "launch",
+            "mainClass": "my.edu.upm.csc4702.app.Launcher",
+            "projectName": "scara-kinematics"
+        },
+        {
+            "type": "java",
+            "name": "Part B - IK Runner (interactive)",
+            "request": "launch",
+            "mainClass": "my.edu.upm.csc4702.app.InverseKinematicsRunner",
+            "projectName": "scara-kinematics",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Part B - IK Runner (3 test targets)",
+            "request": "launch",
+            "mainClass": "my.edu.upm.csc4702.app.InverseKinematicsRunner",
+            "projectName": "scara-kinematics",
+            "args": "test",
+            "console": "integratedTerminal"
+        }
+    ]
+}

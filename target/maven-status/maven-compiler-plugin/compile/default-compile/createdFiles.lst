@@ -1,0 +1,16 @@
+my\edu\upm\csc4702\ga\GeneticAlgorithm$1.class
+my\edu\upm\csc4702\ga\GAConfig.class
+my\edu\upm\csc4702\kinematics\RobotArm2D.class
+my\edu\upm\csc4702\app\ForwardKinematicsApp$1.class
+my\edu\upm\csc4702\ga\GAConfig$CrossoverType.class
+my\edu\upm\csc4702\ga\GenerationResult.class
+my\edu\upm\csc4702\math\Matrix3.class
+my\edu\upm\csc4702\app\ForwardKinematicsApp.class
+my\edu\upm\csc4702\ga\FitnessFunction.class
+my\edu\upm\csc4702\ga\Chromosome.class
+my\edu\upm\csc4702\app\ArmCanvas.class
+my\edu\upm\csc4702\ga\GeneticAlgorithm.class
+my\edu\upm\csc4702\app\InverseKinematicsRunner.class
+my\edu\upm\csc4702\ga\GAConfig$SelectionType.class
+my\edu\upm\csc4702\app\Launcher.class
+my\edu\upm\csc4702\math\Vec2.class

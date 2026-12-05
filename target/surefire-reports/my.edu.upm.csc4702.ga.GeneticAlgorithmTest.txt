@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: my.edu.upm.csc4702.ga.GeneticAlgorithmTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.046 s <<< FAILURE! -- in my.edu.upm.csc4702.ga.GeneticAlgorithmTest
+my.edu.upm.csc4702.ga.GeneticAlgorithmTest.reachesThreeTargetsWithinRequiredError -- Time elapsed: 0.025 s <<< ERROR!
+java.lang.UnsupportedOperationException: TODO: FitnessFunction.evaluate
+	at my.edu.upm.csc4702.ga.FitnessFunction.evaluate(FitnessFunction.java:32)
+	at my.edu.upm.csc4702.ga.GeneticAlgorithm.evaluateAll(GeneticAlgorithm.java:72)
+	at my.edu.upm.csc4702.ga.GeneticAlgorithm.run(GeneticAlgorithm.java:42)
+	at my.edu.upm.csc4702.ga.GeneticAlgorithmTest.reachesThreeTargetsWithinRequiredError(GeneticAlgorithmTest.java:25)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

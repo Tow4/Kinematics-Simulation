@@ -1,0 +1,49 @@
+-------------------------------------------------------------------------------
+Test set: my.edu.upm.csc4702.kinematics.RobotArm2DTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 5, Skipped: 0, Time elapsed: 0.011 s <<< FAILURE! -- in my.edu.upm.csc4702.kinematics.RobotArm2DTest
+my.edu.upm.csc4702.kinematics.RobotArm2DTest.elbowBentNinetyDegrees -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.UnsupportedOperationException: TODO: RobotArm2D.linkTransform
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.linkTransform(RobotArm2D.java:71)
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.transformToJoint2(RobotArm2D.java:76)
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.joint2Position(RobotArm2D.java:87)
+	at my.edu.upm.csc4702.kinematics.RobotArm2DTest.elbowBentNinetyDegrees(RobotArm2DTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+my.edu.upm.csc4702.kinematics.RobotArm2DTest.matchesTrigFormula -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.UnsupportedOperationException: TODO: RobotArm2D.transformToEndEffector
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.transformToEndEffector(RobotArm2D.java:82)
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.endEffectorPosition(RobotArm2D.java:93)
+	at my.edu.upm.csc4702.kinematics.RobotArm2DTest.matchesTrigFormula(RobotArm2DTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+my.edu.upm.csc4702.kinematics.RobotArm2DTest.straightArmAlongX -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: TODO: RobotArm2D.transformToEndEffector
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.transformToEndEffector(RobotArm2D.java:82)
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.endEffectorPosition(RobotArm2D.java:93)
+	at my.edu.upm.csc4702.kinematics.RobotArm2DTest.straightArmAlongX(RobotArm2DTest.java:31)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+my.edu.upm.csc4702.kinematics.RobotArm2DTest.straightArmAlongY -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.UnsupportedOperationException: TODO: RobotArm2D.transformToEndEffector
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.transformToEndEffector(RobotArm2D.java:82)
+	at my.edu.upm.csc4702.kinematics.RobotArm2D.endEffectorPosition(RobotArm2D.java:93)
+	at my.edu.upm.csc4702.kinematics.RobotArm2DTest.straightArmAlongY(RobotArm2DTest.java:39)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+my.edu.upm.csc4702.kinematics.RobotArm2DTest.identityTimesIdentityIsIdentity -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.UnsupportedOperationException: TODO: Matrix3.multiply
+	at my.edu.upm.csc4702.math.Matrix3.multiply(Matrix3.java:78)
+	at my.edu.upm.csc4702.kinematics.RobotArm2DTest.identityTimesIdentityIsIdentity(RobotArm2DTest.java:20)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
