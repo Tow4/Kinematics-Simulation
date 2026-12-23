@@ -63,12 +63,7 @@ public class RobotArm2D {
      * joint followed by a link of length {@code a}.
      */
     public static Matrix3 linkTransform(double theta, double a) {
-        // TODO (Part A): rotate by theta, then translate a along the new x-axis.
-        //   Hint: Matrix3.rotation(theta).multiply(Matrix3.translation(a, 0))
-        //   which gives | cos -sin a*cos |
-        //               | sin  cos a*sin |
-        //               |  0    0    1   |
-        throw new UnsupportedOperationException("TODO: RobotArm2D.linkTransform");
+        return Matrix3.rotation(theta).multiply(Matrix3.translation(a, 0));
     }
 
     /** T_0_1 : base frame to joint-2 frame. */
@@ -78,8 +73,9 @@ public class RobotArm2D {
 
     /** T_0_2 = T_0_1 * T_1_2 : base frame to end-effector frame. */
     public Matrix3 transformToEndEffector(double q1, double q2) {
-        // TODO (Part A): chain the two link transforms
-        throw new UnsupportedOperationException("TODO: RobotArm2D.transformToEndEffector");
+        Matrix3 t01 = transformToJoint2(q1);
+        Matrix3 t12 = linkTransform(q2, a2);
+        return t01.multiply(t12);
     }
 
     /** Position of joint 2 (where q2 rotates) in the base frame. */

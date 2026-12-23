@@ -27,8 +27,9 @@ public class FitnessFunction {
 
     /** Computes, caches and returns the fitness of {@code c}. */
     public double evaluate(Chromosome c) {
-        // TODO (Part B): use arm.endEffectorPosition(c.q1(), c.q2()) and return
-        //   the Euclidean distance to the target. Remember to c.setFitness(...).
-        throw new UnsupportedOperationException("TODO: FitnessFunction.evaluate");
+        Vec2 position =  arm.endEffectorPosition(c.q1(), c.q2());
+        double error = position.distanceTo(target);
+        c.setFitness(error);
+        return error;
     }
 }

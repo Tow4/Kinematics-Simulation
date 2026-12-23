@@ -85,9 +85,12 @@ public class ArmCanvas extends Canvas {
     }
 
     private void redraw() {
-        GraphicsContext g = getGraphicsContext2D();
         double w = getWidth();
         double h = getHeight();
+        if (w <= 0 || h <= 0) {
+            return;
+        }
+        GraphicsContext g = getGraphicsContext2D();
         g.setFill(Color.web("#fafafa"));
         g.fillRect(0, 0, w, h);
 
@@ -114,12 +117,16 @@ public class ArmCanvas extends Canvas {
     }
 
     private void drawGrid(GraphicsContext g, double w, double h) {
+        double s = scale();
+        if (s <= 0) {
+            return;
+        }
         double step = niceStep(worldRadius / 4);
         g.setLineWidth(1);
         g.setStroke(Color.web("#e4e4e4"));
         g.setFill(Color.GRAY);
         g.setFont(Font.font(10));
-        int n = (int) Math.ceil(Math.max(w, h) / scale() / step);
+        int n = (int) Math.ceil(Math.max(w, h) / s / step);
         for (int i = -n; i <= n; i++) {
             double x = sx(i * step);
             double y = sy(i * step);

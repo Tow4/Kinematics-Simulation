@@ -118,8 +118,14 @@ public class GeneticAlgorithm {
 
     /** Pick {@code tournamentSize} random individuals, return the best (lowest fitness). */
     Chromosome tournamentSelection(List<Chromosome> population) {
-        // TODO (Part B)
-        throw new UnsupportedOperationException("TODO: tournamentSelection");
+        Chromosome best = null;
+        for (int i = 0; i < config.getTournamentSize(); i++) {
+            Chromosome candidate = population.get(rng.nextInt(population.size()));
+            if (best == null || candidate.getFitness() < best.getFitness()) {
+                best = candidate;
+            }
+        }
+        return best;
     }
 
     /**
@@ -127,8 +133,18 @@ public class GeneticAlgorithm {
      * first, e.g. weight = 1 / (1 + error), then spin the wheel.
      */
     Chromosome rouletteWheelSelection(List<Chromosome> population) {
-        // TODO (Part B)
-        throw new UnsupportedOperationException("TODO: rouletteWheelSelection");
+        double total = 0;
+        for (Chromosome c : population) {
+            total += 1.0 / (1.0 + c.getFitness());
+        }
+        double spin = rng.nextDouble() * total;
+        for (Chromosome c : population) {
+            spin -= 1.0 / (1.0 + c.getFitness());
+            if (spin <= 0) {
+                return c;
+            }
+        }
+        return population.get(population.size() - 1); // fallback
     }
 
     private Chromosome[] crossover(Chromosome p1, Chromosome p2) {
@@ -140,14 +156,22 @@ public class GeneticAlgorithm {
 
     /** With 2 genes the only cut point is between q1 and q2: children swap q2. */
     Chromosome[] singlePointCrossover(Chromosome p1, Chromosome p2) {
-        // TODO (Part B): return two NEW chromosomes
-        throw new UnsupportedOperationException("TODO: singlePointCrossover");
+        Chromosome child1 = new Chromosome(p1.q1(), p2.q2());
+        Chromosome child2 = new Chromosome(p2.q1(), p1.q2());
+        return new Chromosome[]{child1, child2};
     }
 
     /** For each gene, flip a coin to decide which parent each child inherits from. */
     Chromosome[] uniformCrossover(Chromosome p1, Chromosome p2) {
-        // TODO (Part B): return two NEW chromosomes
-        throw new UnsupportedOperationException("TODO: uniformCrossover");
+        boolean swapQ1 = rng.nextBoolean();
+        boolean swapQ2 = rng.nextBoolean();
+        Chromosome child1 = new Chromosome(
+                swapQ1 ? p2.q1() : p1.q1(),
+                swapQ2 ? p2.q2() : p1.q2());
+        Chromosome child2 = new Chromosome(
+                swapQ1 ? p1.q1() : p2.q1(),
+                swapQ2 ? p1.q2() : p2.q2());
+        return new Chromosome[]{child1, child2};
     }
 
     /**
@@ -158,8 +182,12 @@ public class GeneticAlgorithm {
      * Tip: shrinking mutationStep as the error gets small helps reach < 0.01.
      */
     void mutate(Chromosome child) {
-        // TODO (Part B)
-        throw new UnsupportedOperationException("TODO: mutate");
+        for (int i = 0; i < 2; i++) {
+            if (rng.nextDouble() < config.getMutationRate()) {
+                double delta = (rng.nextDouble() * 2 - 1) * config.getMutationStep();
+                child.setGene(i, child.getGene(i) + delta);
+            }
+        }
     }
 
     // ------------------------------------------------------------------ accessors

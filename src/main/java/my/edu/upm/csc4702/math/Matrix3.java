@@ -53,19 +53,24 @@ public final class Matrix3 {
      * Pure rotation about the z-axis by {@code theta} radians.
      */
     public static Matrix3 rotation(double theta) {
-        // TODO (Part A): build the 3x3 rotation matrix
-        //   | cos -sin 0 |
-        //   | sin  cos 0 |
-        //   |  0    0  1 |
-        throw new UnsupportedOperationException("TODO: Matrix3.rotation");
+        double c = Math.cos(theta);
+        double s = Math.sin(theta);
+        return new Matrix3(new double[][]{
+                {c, -s, 0},
+                {s, c, 0},
+                {0, 0, 1}
+        });
     }
 
     /**
      * Pure translation by (x, y).
      */
     public static Matrix3 translation(double x, double y) {
-        // TODO (Part A): build the 3x3 translation matrix
-        throw new UnsupportedOperationException("TODO: Matrix3.translation");
+        return new Matrix3(new double[][]{
+                {1, 0, x},
+                {0, 1, y},
+                {0, 0, 1}
+        });
     }
 
     /**
@@ -73,9 +78,17 @@ public final class Matrix3 {
      * Used to chain frames: T_0_2 = T_0_1.multiply(T_1_2).
      */
     public Matrix3 multiply(Matrix3 other) {
-        // TODO (Part A): standard 3x3 matrix multiplication
-        //   result[r][c] = sum over k of this[r][k] * other[k][c]
-        throw new UnsupportedOperationException("TODO: Matrix3.multiply");
+        double[][] result = new double[3][3];
+        for (int r = 0; r < 3; r++) {
+            for (int c = 0; c < 3; c++) {
+                double sum = 0;
+                for (int k = 0; k < 3; k++) {
+                    sum += this.m[r][k] * other.m[k][c];
+                }
+                result[r][c] = sum;
+            }
+        }
+        return new Matrix3(result);
     }
 
     /**
@@ -83,8 +96,9 @@ public final class Matrix3 {
      * [x' y' 1]^T = T * [x y 1]^T.
      */
     public Vec2 transform(Vec2 p) {
-        // TODO (Part A): multiply this matrix by the homogeneous vector [p.x, p.y, 1]
-        throw new UnsupportedOperationException("TODO: Matrix3.transform");
+        double x = m[0][0] * p.x() + m[0][1] * p.y() + m[0][2];
+        double y = m[1][0] * p.x() + m[1][1] * p.y() + m[1][2];
+        return new Vec2(x, y);
     }
 
     /** Pretty multi-line string, handy for printing in the report / UI. */
