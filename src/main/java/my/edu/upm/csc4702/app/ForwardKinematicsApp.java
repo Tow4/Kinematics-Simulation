@@ -26,9 +26,9 @@ import my.edu.upm.csc4702.math.Vec2;
  *  - "Draw pose"  : draws the arm at (q1, q2) immediately
  *  - "Animate"    : moves the arm from (0, 0) to (q1, q2)
  *  - "Reverse"    : moves the arm back from its current pose to (0, 0)
- * and shows T_0_1, T_1_2, T_0_2 so you can screenshot them for the report.
+ * and displays T_0_1, T_1_2, and T_0_2.
  *
- * All positions come from {@link RobotArm2D} (your homogeneous transforms).
+ * All positions are computed via {@link RobotArm2D}.
  */
 public class ForwardKinematicsApp extends Application {
 
@@ -159,24 +159,18 @@ public class ForwardKinematicsApp extends Application {
 
         double q1 = Math.toRadians(q1Deg);
         double q2 = Math.toRadians(q2Deg);
-        try {
-            Vec2 j2 = arm.joint2Position(q1);
-            Vec2 ee = arm.endEffectorPosition(q1, q2);
-            canvas.setPose(j2, ee);
+        Vec2 j2 = arm.joint2Position(q1);
+        Vec2 ee = arm.endEffectorPosition(q1, q2);
+        canvas.setPose(j2, ee);
 
-            Matrix3 t01 = RobotArm2D.linkTransform(q1, arm.getA1());
-            Matrix3 t12 = RobotArm2D.linkTransform(q2, arm.getA2());
-            Matrix3 t02 = arm.transformToEndEffector(q1, q2);
-            matrixArea.setText(String.format(
-                    "q1 = %.2f deg, q2 = %.2f deg%n%nT_0_1 =%n%s%nT_1_2 =%n%s%nT_0_2 = T_0_1 * T_1_2 =%n%s%n"
-                            + "Joint 2      = %s%nEnd-effector = %s%n",
-                    q1Deg, q2Deg, t01, t12, t02, j2, ee));
-            status.setText(String.format("q1=%.1f, q2=%.1f  ->  EE %s", q1Deg, q2Deg, ee));
-        } catch (UnsupportedOperationException ex) {
-            stopAnimation();
-            canvas.showMessage("Forward kinematics not implemented yet: " + ex.getMessage());
-            status.setText(ex.getMessage() + " - implement it in Matrix3 / RobotArm2D.");
-        }
+        Matrix3 t01 = RobotArm2D.linkTransform(q1, arm.getA1());
+        Matrix3 t12 = RobotArm2D.linkTransform(q2, arm.getA2());
+        Matrix3 t02 = arm.transformToEndEffector(q1, q2);
+        matrixArea.setText(String.format(
+                "q1 = %.2f deg, q2 = %.2f deg%n%nT_0_1 =%n%s%nT_1_2 =%n%s%nT_0_2 = T_0_1 * T_1_2 =%n%s%n"
+                        + "Joint 2      = %s%nEnd-effector = %s%n",
+                q1Deg, q2Deg, t01, t12, t02, j2, ee));
+        status.setText(String.format("q1=%.1f, q2=%.1f  ->  EE %s", q1Deg, q2Deg, ee));
     }
 
     /** Smoothly interpolates joint angles from (fromQ1, fromQ2) to (toQ1, toQ2). */

@@ -6,8 +6,8 @@ import java.util.Random;
 /**
  * One candidate solution: the joint angles [q1, q2] in radians.
  *
- * Chromosome representation (explain this in your report):
- * real-valued encoding, gene[0] = q1, gene[1] = q2, each in [-PI, PI].
+ * Chromosome representation: real-valued encoding, gene[0] = q1, gene[1] = q2,
+ * each in [-PI, PI].
  */
 public class Chromosome {
 

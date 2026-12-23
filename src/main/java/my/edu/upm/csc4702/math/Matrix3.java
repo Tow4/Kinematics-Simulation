@@ -10,8 +10,6 @@ package my.edu.upm.csc4702.math;
  * </pre>
  *
  * Immutable: every operation returns a new matrix.
- * NOTE: the assignment requires you to implement the maths yourself - do not
- * replace this class with a library.
  */
 public final class Matrix3 {
 

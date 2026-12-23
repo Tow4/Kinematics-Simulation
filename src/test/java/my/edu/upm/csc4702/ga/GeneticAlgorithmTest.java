@@ -10,8 +10,8 @@ import my.edu.upm.csc4702.kinematics.RobotArm2D;
 import my.edu.upm.csc4702.math.Vec2;
 
 /**
- * FAILS until Part A and Part B TODOs are implemented.
- * Checks requirement 6: error < 0.01 on at least three targets.
+ * Unit test verifying that the Genetic Algorithm converges within 0.01 units
+ * across three target positions.
  */
 class GeneticAlgorithmTest {
 

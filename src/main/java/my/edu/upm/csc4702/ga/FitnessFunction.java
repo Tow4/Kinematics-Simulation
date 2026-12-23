@@ -5,7 +5,7 @@ import my.edu.upm.csc4702.math.Vec2;
 
 /**
  * Fitness = Euclidean distance between the target and the end-effector
- * position computed by YOUR forward kinematics. Lower is better; 0 is perfect.
+ * position computed by {@link RobotArm2D} forward kinematics. Lower is better; 0 is ideal.
  */
 public class FitnessFunction {
 

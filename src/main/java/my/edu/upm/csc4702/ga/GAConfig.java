@@ -1,10 +1,8 @@
 package my.edu.upm.csc4702.ga;
 
 /**
- * GA parameters. Justify the values you choose in the report
- * (population size, crossover rate, mutation rate, number of generations...).
- *
- * The defaults below are only starting points - tune them.
+ * Genetic Algorithm hyperparameters (population size, generations, crossover/mutation
+ * rates, perturbation step, elitism, operator types, and random seed).
  */
 public class GAConfig {
 
@@ -25,7 +23,7 @@ public class GAConfig {
     private double targetError = 0.001;
     private SelectionType selectionType = SelectionType.TOURNAMENT;
     private CrossoverType crossoverType = CrossoverType.UNIFORM;
-    /** Fixed seed makes runs reproducible for your report. Use null for random. */
+    /** Fixed seed for reproducible runs; set to null for non-deterministic runs. */
     private Long seed = 42L;
 
     public int getPopulationSize() { return populationSize; }

@@ -23,9 +23,7 @@ import my.edu.upm.csc4702.math.Vec2;
  *   mvn exec:java                       interactive (asks for a1, a2, x, y)
  *   mvn exec:java -Dexec.args="test"    runs the 3 predefined test targets
  *
- * Each run is also saved to output/ga_&lt;x&gt;_&lt;y&gt;.csv - use it to plot the
- * convergence chart for the report, or to feed the optional animation /
- * simulation software.
+ * Each run is also exported to output/ga_&lt;x&gt;_&lt;y&gt;.csv for convergence analysis.
  */
 public class InverseKinematicsRunner {
 
@@ -35,7 +33,7 @@ public class InverseKinematicsRunner {
     private static final double DEFAULT_A1 = 1.0;
     private static final double DEFAULT_A2 = 0.8;
 
-    /** At least three test targets (requirement 6). Change them as you like. */
+    /** Predefined test targets spanning three quadrants. */
     private static final Vec2[] TEST_TARGETS = {
             new Vec2(1.2, 0.6),
             new Vec2(-0.5, 1.3),
@@ -44,7 +42,7 @@ public class InverseKinematicsRunner {
 
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
-        GAConfig config = new GAConfig(); // tune parameters here
+        GAConfig config = new GAConfig();
 
         if (args.length > 0 && args[0].equalsIgnoreCase("test")) {
             RobotArm2D arm = new RobotArm2D(DEFAULT_A1, DEFAULT_A2);
@@ -76,13 +74,7 @@ public class InverseKinematicsRunner {
         }
 
         GeneticAlgorithm ga = new GeneticAlgorithm(config, new FitnessFunction(arm, target));
-        List<GenerationResult> history;
-        try {
-            history = ga.run(System.out::println);
-        } catch (UnsupportedOperationException e) {
-            System.out.println("Not implemented yet: " + e.getMessage());
-            return;
-        }
+        List<GenerationResult> history = ga.run(System.out::println);
 
         GenerationResult last = history.get(history.size() - 1);
         System.out.println("-".repeat(100));

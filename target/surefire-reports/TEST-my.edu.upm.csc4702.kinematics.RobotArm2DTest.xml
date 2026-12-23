@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin"/>
-    <property name="sun.java.command" value="C:\Users\towa\AppData\Local\Temp\surefire16927229897540301049\surefirebooter-20261223201310982_3.jar C:\Users\towa\AppData\Local\Temp\surefire16927229897540301049 2026-12-23T20-13-10_760-jvmRun1 surefire-20261223201310982_1tmp surefire_0-20261223201310982_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\towa\AppData\Local\Temp\surefire16600100285352823518\surefirebooter-20261224035449067_3.jar C:\Users\towa\AppData\Local\Temp\surefire16600100285352823518 2026-12-24T03-54-48_840-jvmRun1 surefire-20261224035449067_1tmp surefire_0-20261224035449067_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\towa\Desktop\RoboticsAnti\target\test-classes;C:\Users\towa\Desktop\RoboticsAnti\target\classes;C:\Users\towa\.m2\repository\org\openjfx\javafx-controls\21.0.5\javafx-controls-21.0.5.jar;C:\Users\towa\.m2\repository\org\openjfx\javafx-controls\21.0.5\javafx-controls-21.0.5-win.jar;C:\Users\towa\.m2\repository\org\openjfx\javafx-graphics\21.0.5\javafx-graphics-21.0.5.jar;C:\Users\towa\.m2\repository\org\openjfx\javafx-graphics\21.0.5\javafx-graphics-21.0.5-win.jar;C:\Users\towa\.m2\repository\org\openjfx\javafx-base\21.0.5\javafx-base-21.0.5.jar;C:\Users\towa\.m2\repository\org\openjfx\javafx-base\21.0.5\javafx-base-21.0.5-win.jar;C:\Users\towa\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\towa\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\towa\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\towa\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\towa\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\towa\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\towa\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\towa\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\towa\AppData\Local\Temp\surefire16927229897540301049\surefirebooter-20261223201310982_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\towa\AppData\Local\Temp\surefire16600100285352823518\surefirebooter-20261224035449067_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.21.1+2"/>
@@ -50,7 +50,7 @@
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\towa\AppData\Local\Temp\exebox-escape-3079591202\exeboxtools;C:/Users/towa/.gemini/antigravity/bin;C:\Users\towa\AppData\Roaming\Antigravity\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Microsoft VS Code\bin\copilot-shim;C:\Program Files\Git\cmd;C:\Users\towa\AppData\Local\Microsoft\WindowsApps;C:\Users\towa\.local\node;C:\Users\towa\.local\bin;C:/Users/towa/.gemini/antigravity/plugin_bin/gdocs;."/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\towa\.gemini\antigravity\plugin_cli_shims\agy-plugin-cli-3512923290;C:/Users/towa/.gemini/antigravity/bin;C:\Users\towa\AppData\Roaming\Antigravity\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft VS Code\bin;C:\Program Files\Microsoft VS Code\bin\copilot-shim;C:\Program Files\Git\cmd;C:\Users\towa\AppData\Local\Microsoft\WindowsApps;C:\Users\towa\.local\node;C:\Users\towa\.local\bin;C:/Users/towa/.gemini/antigravity/plugin_bin/gdocs;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="java.vendor" value="Eclipse Adoptium"/>
     <property name="java.vm.version" value="17.0.21.1+2"/>
@@ -58,9 +58,9 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="elbowBentNinetyDegrees" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.003"/>
-  <testcase name="matchesTrigFormula" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.0"/>
+  <testcase name="elbowBentNinetyDegrees" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.002"/>
+  <testcase name="matchesTrigFormula" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.002"/>
   <testcase name="straightArmAlongX" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.0"/>
   <testcase name="straightArmAlongY" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.0"/>
-  <testcase name="identityTimesIdentityIsIdentity" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.001"/>
+  <testcase name="identityTimesIdentityIsIdentity" classname="my.edu.upm.csc4702.kinematics.RobotArm2DTest" time="0.0"/>
 </testsuite>

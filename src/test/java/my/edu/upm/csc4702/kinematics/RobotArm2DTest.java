@@ -7,10 +7,6 @@ import org.junit.jupiter.api.Test;
 import my.edu.upm.csc4702.math.Matrix3;
 import my.edu.upm.csc4702.math.Vec2;
 
-/**
- * These tests FAIL until you implement the TODOs in Matrix3 and RobotArm2D.
- * Run with: mvn test
- */
 class RobotArm2DTest {
 
     private static final double EPS = 1e-9;

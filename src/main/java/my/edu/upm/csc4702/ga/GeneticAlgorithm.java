@@ -11,9 +11,6 @@ import my.edu.upm.csc4702.math.Vec2;
 /**
  * Genetic Algorithm that searches for joint angles (q1, q2) minimising the
  * distance between the end-effector and a target point.
- *
- * The main loop in {@link #run(Consumer)} is provided. Your job (Part B) is to
- * implement the operators: selection, crossover and mutation.
  */
 public class GeneticAlgorithm {
 
@@ -107,7 +104,7 @@ public class GeneticAlgorithm {
         return next;
     }
 
-    // ------------------------------------------------------------------ operators (TODO)
+    // ------------------------------------------------------------------ operators
 
     private Chromosome select(List<Chromosome> population) {
         return switch (config.getSelectionType()) {
@@ -176,13 +173,11 @@ public class GeneticAlgorithm {
 
     /**
      * Random perturbation: for each gene, with probability mutationRate, add a
-     * random value in [-mutationStep, +mutationStep]. Use child.setGene(...) so
-     * the angle is wrapped and the cached fitness is cleared.
-     *
-     * Tip: shrinking mutationStep as the error gets small helps reach < 0.01.
+     * uniform random value in [-mutationStep, +mutationStep], wrap into [-PI, PI],
+     * and invalidate cached fitness.
      */
     void mutate(Chromosome child) {
-        for (int i = 0; i < 2; i++) {
+        for (int i = 0; i < Chromosome.GENE_COUNT; i++) {
             if (rng.nextDouble() < config.getMutationRate()) {
                 double delta = (rng.nextDouble() * 2 - 1) * config.getMutationStep();
                 child.setGene(i, child.getGene(i) + delta);
